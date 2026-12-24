@@ -19,6 +19,7 @@ Clients for the ATProtocol or Bluesky. Web, mobile, desktop, and other clients i
 
 - [Ouranos](https://useouranos.app) - Your friendly Bluesky client for the web.
 - [scroll.blue](https://scroll.blue) - A minimal and open-source ATProtocol web client.
+- [Set to Send](https://settosend.com) - Schedules Bluesky posts and threads, with a calendar, approvals, an API and an MCP server.
 
 ## Contribute
 
